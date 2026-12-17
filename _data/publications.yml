@@ -41,7 +41,7 @@
 
 - id: core-vfi
   permalink: /publication/core-vfi
-  status: Coming soon
+  status: Under review
   authors: C Song, Y Wu, Y Zhang, Y Yang, C Zhang
   image: core-vfi.gif
   contain: true
@@ -82,7 +82,7 @@
 
 - id: code2view
   permalink: /publication/code2view
-  status: Coming soon
+  status: Under review
   authors: Y Zhang*, C Song*, R Li, C Zhang
   image: code2view.jpg
   video: code2view.mp4
@@ -118,7 +118,7 @@
 
 - id: worldact
   permalink: /publication/worldact
-  status: Coming soon
+  status: Under review
   authors: Y Du, C Song, F Zheng, Y Wang, R Chen, C Zhang
   image: worldact.jpg
   video: worldact.mp4

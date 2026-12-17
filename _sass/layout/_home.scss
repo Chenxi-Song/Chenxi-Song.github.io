@@ -191,16 +191,32 @@ aside { grid-area: profile; }
   z-index: 2;
 }
 .author__clustrmaps {
+  position: relative;
   margin: 24px auto 0;
   max-width: 185px;
+  border-radius: 8px;
+  overflow: hidden;
   text-align: center;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
   font-size: 12px;
+  line-height: 0;
 }
 .author__clustrmaps img { height: auto; margin: auto; }
-.author__count { margin-top: 6px; }
-.author__count b { color: inherit; font-weight: 500; }
+.author__count { line-height: 1.25; }
+.author__count b { color: inherit; font-weight: 600; }
+/* Overlay the total only once MapMyVisitors has inserted its widget. */
+.author__clustrmaps #mapmyvisitors-widget { isolation: isolate; }
+#mapmyvisitors-widget ~ .author__count {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  padding: 5px 4px 12px;
+  background: linear-gradient(to bottom, rgba(16, 34, 52, .75), transparent);
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .55);
+  pointer-events: none;
+}
 #about p + p { margin-top: 12px; }
 #about a { white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--rule); }
 #about a:hover { text-decoration-color: currentColor; }
@@ -414,7 +430,6 @@ body:has(dialog[open]) { overflow: hidden; }
   color: var(--muted);
   font-size: 13px;
 }
-.site-footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .site-footer a { color: inherit; }
 .text-page h1 { margin-bottom: 24px; }
 .text-page h2 { font-size: 23px; }

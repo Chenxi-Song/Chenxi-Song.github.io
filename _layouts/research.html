@@ -93,13 +93,7 @@ layout: compress
       </main>
       <footer class="site-footer">
         <span>© {{ site.time | date: '%Y' }} {{ author.name }}</span>
-        <nav aria-label="More">
-          {% for item in site.data.navigation.main %}
-            {% if item.url == '/awards/' or item.url == '/misc/' %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endif %}
-          {% endfor %}
-          <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
-          <a href="#top">Back to top ↑</a>
-        </nav>
+        <a href="#top">Back to top ↑</a>
       </footer>
     </div>
     {% include visitor-counter.html %}
