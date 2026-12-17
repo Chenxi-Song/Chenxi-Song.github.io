@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: research
 title: "Awards"
 permalink: /awards/
 author_profile: true

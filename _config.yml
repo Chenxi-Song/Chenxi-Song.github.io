@@ -185,6 +185,8 @@ exclude:
   - log
   - node_modules
   - package.json*
+  - page_video
+  - resume
   - Rakefile
   - README
   - tmp
@@ -257,7 +259,7 @@ defaults:
       path: ""
       type: teaching
     values:
-      layout: single
+      layout: research
       author_profile: true
       share: true
       comments: true
@@ -266,7 +268,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: research
       author_profile: true
       share: true
       comments: true

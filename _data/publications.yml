@@ -1,0 +1,178 @@
+# Display order for the homepage and the publications index. Titles come from _publications.
+- id: worldinworld
+  permalink: /publication/2026-worldinworld
+  authors: C Song, Y Yang, C Zhang
+  venue: arXiv preprint, 2026
+  image: worldinworld.gif
+  project: https://chenxi-song.github.io/worldinworld/
+  pdf: https://arxiv.org/abs/2609.11548
+  code: https://github.com/Westlake-AGI-Lab/WorldinWorld
+
+- id: worldforge
+  permalink: /publication/2025-worldforge
+  display_title: 'WorldForge: Taming Video Models for 3D and 4D Generation via Zero-Shot Camera Control'
+  authors: C Song, Y Yang, T Zhao, R Li, C Zhang
+  venue: CVPR 2026
+  highlight: true
+  image: worldforge.gif
+  project: https://worldforge-agi.github.io
+  pdf: https://arxiv.org/abs/2509.15130
+  code: https://github.com/Westlake-AGI-Lab/WorldForge
+
+- id: design2real
+  permalink: /publication/2026-design2real
+  authors: C Song, Y Yan, J Zhang, Z Li, M Hu, C Zhang
+  venue: arXiv preprint, 2026
+  project: https://chenxi-song.github.io/design2real/
+  pdf: https://arxiv.org/abs/2612.24569
+  code: https://github.com/Westlake-AGI-Lab/Design2Real
+  image: design2real.jpg
+  video: design2real.mp4
+  preview_label: 'A moving divider compares the 3D layouts with the generated indoor walkthroughs.'
+
+- id: worldforge-v2
+  permalink: /publication/2026-worldforge-v2
+  authors: C Song, Y Yang, T Zhao, R Li, JT Zhou, C Zhang
+  venue: arXiv preprint, 2026
+  image: worldforge-v2.gif
+  contain: true
+  pdf: https://arxiv.org/abs/2610.31640
+  code: https://github.com/Westlake-AGI-Lab/WorldForge
+
+- id: core-vfi
+  permalink: /publication/core-vfi
+  status: Coming soon
+  authors: C Song, Y Wu, Y Zhang, Y Yang, C Zhang
+  image: core-vfi.gif
+  contain: true
+
+- id: fewarnet
+  permalink: /publication/2024-fewarnet
+  authors: C Song, S Wang, J Wei, Y Zhao
+  venue: IEEE Transactions on Circuits and Systems for Video Technology, 2024
+  image: fewarnet2.png
+  pdf: https://doi.org/10.1109/TCSVT.2024.3395447
+
+- id: switchcraft
+  permalink: /publication/2026-switchcraft
+  authors: Q Xu, C Song, Y Cai, C Zhang
+  project_lead: true
+  venue: CVPR 2026
+  image: switchcraft.gif
+  project: https://switchcraft-project.github.io/
+  pdf: https://arxiv.org/abs/2602.23956
+  code: https://github.com/Westlake-AGI-Lab/SwitchCraft
+
+- id: freelunch
+  permalink: /publication/2026-freelunch
+  authors: J Tian, C Song, W Cheng, C Zhang
+  project_lead: true
+  venue: CVPR 2026
+  image: freelunch.gif
+  pdf: https://arxiv.org/abs/2603.25209
+  code: https://github.com/Westlake-AGI-Lab/FreeLOC
+
+- id: wide-baseline
+  permalink: /publication/2023-wide-baseline
+  authors: C Song, S Wang, J Wei, Y Zhao, R Zhang
+  venue: Displays, 2023
+  image: widebaseline.png
+  contain: true
+  pdf: https://doi.org/10.1016/j.displa.2023.102503
+
+- id: code2view
+  permalink: /publication/code2view
+  status: Coming soon
+  authors: Y Zhang*, C Song*, R Li, C Zhang
+  image: code2view.jpg
+  video: code2view.mp4
+  preview_label: 'Four camera paths through a farm, a castle campus, a village and an anime campus.'
+
+- id: flowdirector
+  permalink: /publication/2025-flowdirector
+  authors: G Li, Y Yang, C Song, C Zhang
+  venue: CVPR 2026
+  image: flowdirector.gif
+  project: https://flowdirector-edit.github.io/
+  pdf: https://arxiv.org/abs/2506.05046
+  code: https://github.com/Westlake-AGI-Lab/FlowDirector
+
+- id: fast3dcache
+  permalink: /publication/2025-fast3dcache
+  authors: M Yang, Y Yang, C Xu, C Song, Y Zuo, T Zhao, R Li, C Zhang
+  venue: CVPR 2026
+  image: fast3dcache.gif
+  project: https://fast3dcache-agi.github.io
+  pdf: https://arxiv.org/abs/2511.22533
+  code: https://github.com/Westlake-AGI-Lab/Fast3Dcache
+
+- id: videdit3d
+  permalink: /publication/2026-videdit3d
+  authors: Y Yang, C Song, T Zhao, J Xu, W Rao, Y Chen, Y Wang, C Zhang
+  venue: arXiv preprint, 2026
+  project: https://2hitee.github.io/VidEdit3D-page/
+  pdf: https://arxiv.org/pdf/2610.35756
+  code: https://github.com/2hiTee/VidEdit3D
+  image: videdit3d.jpg
+  video: videdit3d.mp4
+
+- id: worldact
+  permalink: /publication/worldact
+  status: Coming soon
+  authors: Y Du, C Song, F Zheng, Y Wang, R Chen, C Zhang
+  image: worldact.jpg
+  video: worldact.mp4
+  preview_label: 'Reference actions on the left and WorldAct results on the right show a fireball, a backflip, cheering and sneaking.'
+
+- id: appagentx
+  permalink: /publication/2025-appagentx
+  display_title: 'AppAgentX: Evolving GUI agents as proficient smartphone users'
+  authors: W Jiang, Y Zhuang, C Song, X Yang, JT Zhou, C Zhang
+  venue: arXiv preprint, 2025
+  image: appagentx.gif
+  project: https://appagentx.github.io/
+  pdf: https://arxiv.org/abs/2503.02268
+  code: https://github.com/Westlake-AGI-Lab/AppAgentX
+
+- id: gs2ci
+  permalink: /publication/2026-gs2ci
+  authors: Y Yang, C Song, P Wang, X Yuan, C Zhang
+  venue: arXiv preprint, 2026
+  image: gs2ci.jpg
+  contain: true
+  arxiv: https://arxiv.org/abs/2608.13502
+  code: https://github.com/Westlake-AGI-Lab/GS2CI
+
+- id: dyweight
+  permalink: /publication/2026-dyweight
+  authors: T Zhao, M Lei, L Yuan, Y Yang, C Song, Y Wang, B Zhu, C Zhang
+  venue: arXiv preprint, 2026
+  image: dyweight.png
+  contain: true
+  pdf: https://arxiv.org/abs/2603.11607
+  code: https://github.com/Westlake-AGI-Lab/DyWeight
+
+- id: styleavatar3d
+  permalink: /publication/2026-styleavatar3d
+  authors: C Zhang, Y Chen, Y Fu, W Cheng, Z Zhou, W Jiang, Z Wang, B Fu, T Chen, G Yu, G Lin, C Song
+  venue: IEEE Journal of Selected Topics in Signal Processing (J-STSP), 2026
+  image: styleavatar3d.png
+  contain: true
+  pdf: https://ieeexplore.ieee.org/abstract/document/11382190
+  code: https://github.com/icoz69/StyleAvatar3D
+
+- id: elemental-image
+  permalink: /publication/2024-elemental-image
+  authors: T Li, S Wang, J Wei, Y Zhao, C Song, R Zhang
+  venue: Displays, 2024
+  image: elemental.png
+  contain: true
+  pdf: https://www.sciencedirect.com/science/article/abs/pii/S0141938224001483
+
+- id: light-field-display
+  permalink: /publication/2020-light-field-display
+  authors: J Wei, S Wang, Y Zhao, M Piao, C Song
+  venue: Applied Optics, 2020
+  image: lightfield.jpg
+  contain: true
+  pdf: https://opg.optica.org/ao/abstract.cfm?uri=ao-59-21-6315

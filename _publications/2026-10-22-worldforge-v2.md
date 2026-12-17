@@ -11,5 +11,3 @@ citation: 'C Song, Y Yang, T Zhao, R Li, JT Zhou, C Zhang. (2026). &quot;WorldFo
 ---
 
 WorldForge V2 combines training-free camera-trajectory guidance with efficient refinement and lightweight adaptation to control camera motion in pretrained video diffusion models.
-
-[arXiv](https://arxiv.org/abs/2610.31640) \| [Code](https://github.com/Westlake-AGI-Lab/WorldForge)

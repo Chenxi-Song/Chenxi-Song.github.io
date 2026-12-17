@@ -1,0 +1,25 @@
+<section id="publications" aria-labelledby="publications-title">
+  <div class="section-head">
+    {% if page.url == '/' %}
+      <h2 id="publications-title"><a href="{{ '/publications/' | relative_url }}">Publications</a></h2>
+    {% else %}
+      <h1 id="publications-title">Publications</h1>
+    {% endif %}
+    <a class="scholar" href="{{ site.author.googlescholar | escape }}"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+  </div>
+  <div class="pub-list{% if page.url == '/publications/' %} directory{% endif %}" {% if page.url == '/' %}tabindex="0" role="region" aria-labelledby="publications-title"{% endif %}>
+    {% for work in site.data.publications %}
+      {% assign paper = site.publications | where: 'permalink', work.permalink | first %}
+      {% assign title = work.display_title | default: paper.title %}
+      <article class="pub-entry" id="{{ work.id }}">
+        {% if page.url == '/' %}{% include paper-preview.html %}{% endif %}
+        <div class="pub-entry__body">
+          <h3 class="pub-entry__title"><a href="{{ paper.url | relative_url }}">{{ title | escape }}</a></h3>
+          {% include paper-authors.html %}
+          {% include paper-resources.html %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+  {% if page.url == '/' %}{% include paper-viewer.html %}{% endif %}
+</section>

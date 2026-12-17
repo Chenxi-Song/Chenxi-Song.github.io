@@ -1,12 +1,14 @@
 ---
-layout: archive
+layout: research
 title: "Education"
 permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
-
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  <article class="list__item">
+    <h2><a href="{{ post.url | relative_url }}" rel="permalink">{{ post.title | smartify }}</a></h2>
+    <p>{{ post.type }}, <em>{{ post.venue }}</em>, {{ post.date | date: "%Y" }}</p>
+    {{ post.excerpt | markdownify }}
+  </article>
 {% endfor %}

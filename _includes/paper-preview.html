@@ -1,0 +1,13 @@
+<div class="pub-entry__thumb pub-entry__thumb--{{ work.id }}">
+  {% if work.video %}
+    <video muted loop playsinline preload="none" poster="{{ work.image | prepend: '/images/paper/' | relative_url }}" src="{{ work.video | prepend: '/images/paper/' | relative_url }}" aria-label="{{ work.preview_label | default: title | escape }}"></video>
+  {% else %}
+    <img {% if work.contain %}class="is-contain"{% endif %} src="{{ work.image | prepend: '/images/paper/' | relative_url }}" alt="{{ work.preview_label | default: title | escape }}" loading="lazy" decoding="async">
+  {% endif %}
+  {% if work.id == 'worldforge' %}<span class="pub-entry__thumb-caption">Single Image to 360° View</span>{% endif %}
+  {% if work.id == 'worldinworld' %}
+    <a class="preview-link" href="{{ work.project }}" aria-label="World in World project"></a>
+  {% else %}
+    <button class="expand-media" type="button" aria-label="Enlarge preview of {{ title | escape }}"><i class="fa-solid fa-expand" aria-hidden="true"></i></button>
+  {% endif %}
+</div>

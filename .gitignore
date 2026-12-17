@@ -5,6 +5,10 @@ _site/
 # Ignore the directory for local files during development
 local/
 
+# Working files for the homepage, not site assets
+/page_video/
+/resume/
+
 # Ignore the Gemfile that is generated
 Gemfile.lock
 

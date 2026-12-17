@@ -1,0 +1,10 @@
+{% if work.project or work.pdf or work.arxiv or work.code %}
+  <div class="pub-entry__links">
+    {% if work.project %}<a href="{{ work.project }}">Project page</a>{% endif %}
+    {% if work.pdf %}<a href="{{ work.pdf | escape }}">PDF</a>{% endif %}
+    {% if work.arxiv %}<a href="{{ work.arxiv }}">arXiv</a>{% endif %}
+    {% if work.code %}<a href="{{ work.code }}">Code</a>{% endif %}
+  </div>
+{% elsif work.status %}
+  <p class="pub-entry__status">{{ work.status | escape }}</p>
+{% endif %}

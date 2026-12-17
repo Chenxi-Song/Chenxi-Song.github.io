@@ -1,11 +1,9 @@
 ---
-layout: archive
+layout: research
 title: "Research Grants and Projects"
 permalink: /projects/
 author_profile: true
 ---
-
-## Research Grants and Projects
 
 **LED-based True 3D Integral Imaging Display Technology Research** (Project No: 2017YFB0404804)  
 *National Key R&D Program of China, Participant*  

@@ -1,0 +1,108 @@
+---
+layout: compress
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    {% include head/custom.html %}
+    <link rel="preload" href="{{ '/assets/fonts/newsreader-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/css/research.css' | relative_url }}">
+    <script>
+      document.documentElement.classList.add('js');
+      try {
+        const preference = localStorage.getItem('theme');
+        if (preference === 'dark' || (preference !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch {}
+    </script>
+    <script defer src="{{ '/assets/js/research.js' | relative_url }}"></script>
+  </head>
+  <body id="top">
+    {% assign author = site.author %}
+    {% assign home = '/' | relative_url %}
+    <div class="wrap">
+      <header class="site-header">
+        <nav aria-label="Main navigation" id="site-links">
+          <a href="{{ home }}" {% if page.url == '/' %}aria-current="page"{% endif %}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="4.25"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>
+            About me
+          </a>
+          {% for item in site.data.navigation.main %}
+            {% if item.url == '/publications/' or item.url == '/teaching/' %}
+              {% assign section_url = page.collection | prepend: '/' | append: '/' %}
+              <a href="{{ item.url | relative_url }}" {% if item.url == page.url %}aria-current="page"{% elsif item.url == section_url %}aria-current="location"{% endif %}>
+                {% if item.url == '/publications/' %}
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg>
+                {% else %}
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1.5 8.5 10.5-5 10.5 5-10.5 5zM5 10.5V17q7 5 14 0v-6.5M22.5 8.5v7"/></svg>
+                {% endif %}
+                {{ item.title }}
+              </a>
+            {% endif %}
+          {% endfor %}
+        </nav>
+        <button id="theme-switch" type="button" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" class="moon" aria-hidden="true"><path d="M21 13a9 9 0 1 1-10-10 7.5 7.5 0 0 0 10 10Z"/></svg>
+          <svg viewBox="0 0 24 24" class="sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M2 12h2m16 0h2M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg>
+        </button>
+      </header>
+      <aside aria-label="Profile">
+        <div class="profile">
+          <a class="portrait" href="{{ home }}" aria-label="{{ author.name }} home">
+            <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" width="1706" height="1279" alt="{{ author.name }} at the beach" fetchpriority="high">
+          </a>
+          <div class="identity">
+            {% if page.url == '/' %}<h1 id="name">{{ author.name }}</h1>{% else %}<a class="profile-name" href="{{ home }}">{{ author.name }}</a>{% endif %}
+            <p>Postdoctoral Researcher<br>AGI Lab, {{ author.employer }}</p>
+            <p class="location">{{ author.location }}</p>
+          </div>
+          <div class="contacts">
+            <a href="mailto:{{ author.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+            <a href="{{ author.googlescholar | escape }}"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+            <a href="https://github.com/{{ author.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+            <a href="{{ author.orcid }}"><i class="fa-brands fa-orcid" aria-hidden="true"></i>ORCID</a>
+            <details class="wechat">
+              <summary><i class="fa-brands fa-weixin" aria-hidden="true"></i>WeChat</summary>
+              <span>{{ author.wechat }}</span>
+            </details>
+          </div>
+        </div>
+        {% include visitor-map.html %}
+      </aside>
+      <main>
+        {% if page.url == '/' or page.url == '/publications/' %}
+          {{ content }}
+        {% elsif page.collection == 'publications' %}
+          {% include research-paper.html %}
+        {% else %}
+          <article class="text-page">
+            {% if page.collection == 'teaching' %}
+              <a class="back-link" href="{{ '/teaching/' | relative_url }}">← Education</a>
+            {% endif %}
+            <h1>{{ page.title }}</h1>
+            {% if page.collection == 'teaching' %}
+              <p class="program-info">{{ page.type }}, <em>{{ page.venue }}</em>, {{ page.date | date: "%Y" }}</p>
+            {% endif %}
+            {{ content }}
+          </article>
+        {% endif %}
+      </main>
+      <footer class="site-footer">
+        <span>© {{ site.time | date: '%Y' }} {{ author.name }}</span>
+        <nav aria-label="More">
+          {% for item in site.data.navigation.main %}
+            {% if item.url == '/awards/' or item.url == '/misc/' %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endif %}
+          {% endfor %}
+          <a href="{{ '/sitemap/' | relative_url }}">Sitemap</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </footer>
+    </div>
+    {% include visitor-counter.html %}
+    {% include analytics.html %}
+  </body>
+</html>

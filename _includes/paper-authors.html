@@ -1,0 +1,10 @@
+<div class="pub-entry__authors">
+  {% assign me = '<b>C Song</b>' %}
+  {% if work.project_lead %}{% assign me = '<b>C Song</b><sup>†</sup>' %}{% endif %}
+  {{ work.authors | escape | replace: 'C Song', me | replace: '*', '<sup>*</sup>' }}
+  {% if work.project_lead %}<span class="note">(project lead)</span>{% endif %}
+  {% if work.authors contains '*' %}<span class="note">(* equal contribution)</span>{% endif %}
+</div>
+{% if work.venue %}
+  <div class="pub-entry__venue">{{ work.venue | escape }}{% if work.highlight %} <span class="highlight">Highlight</span>{% endif %}</div>
+{% endif %}

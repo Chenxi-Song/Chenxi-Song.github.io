@@ -1,0 +1,14 @@
+{% assign work = site.data.publications | where: 'permalink', page.permalink | first %}
+{% assign title = work.display_title | default: page.title %}
+<article class="paper-detail">
+  <a class="back-link" href="{{ '/publications/' | relative_url }}#{{ work.id }}">← Publications</a>
+  <h1>{{ title | escape }}</h1>
+  {% if work %}
+    {% include paper-authors.html %}
+    {% include paper-resources.html %}
+    {% include paper-preview.html %}
+  {% endif %}
+  <div class="paper-text">{{ content }}</div>
+  {% if page.citation %}<p class="citation">{{ page.citation }}</p>{% endif %}
+</article>
+{% if work %}{% include paper-viewer.html %}{% endif %}
