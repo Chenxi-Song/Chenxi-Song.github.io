@@ -10,4 +10,4 @@ paperurl: 'https://arxiv.org/abs/2506.05046'
 citation: 'G Li, Y Yang, C Song, C Zhang. (2025). &quot;FlowDirector: Training-Free Flow Steering for Precise Text-to-Video Editing.&quot; <i>arXiv preprint arXiv:2506.05046</i>.'
 ---
 
-This work introduces FlowDirector, a novel training-free approach for flow steering that enables precise text-to-video editing capabilities.
+FlowDirector edits a video from a text instruction without retraining the model or first inverting the video into noise. It steers the source video toward the requested edit while separately checking that motion stays consistent with the original footage. By comparing several candidate updates at each step, it reduces artifacts as the subject’s appearance or shape changes.

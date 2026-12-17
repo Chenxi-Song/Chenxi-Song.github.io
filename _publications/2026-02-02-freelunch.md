@@ -10,4 +10,4 @@ paperurl: ''
 citation: 'J Tian, C Song, W Cheng, C Zhang. (2026). &quot;Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction.&quot; <i>CVPR 2026</i>.'
 ---
 
-This paper proposes a training-free, layer-adaptive framework for generating long videos using pre-trained video diffusion models. It addresses frame-level relative position and context-length out-of-distribution problems by introducing multi-granularity video-based relative position re-encoding (VRPR) and tiered sparse attention (TSA) with attention sink. The method achieves state-of-the-art performance in long video generation and can be seamlessly integrated into various leading video diffusion models.
+FreeLOC extends video diffusion models trained on short clips to generate longer sequences without further training. It identifies which layers are sensitive to unfamiliar frame distances or longer contexts. In those layers, FreeLOC re-encodes the relative positions of frames and gives nearby frames denser attention than distant ones. This helps the model retain local detail while tracking events over longer intervals.

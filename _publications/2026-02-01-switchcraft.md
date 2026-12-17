@@ -10,4 +10,4 @@ paperurl: ''
 citation: 'Q Xu, C Song, Y Cai, C Zhang. (2026). &quot;SwitchCraft: Training-Free Multi-Event Video Generation with Attention Controls.&quot; <i>CVPR 2026</i>.'
 ---
 
-SwitchCraft is a training-free framework for multi-event video generation. It introduces Event-Aligned Query Steering (EAQS) to steer frame-level attention to align with relevant event prompts, and Auto-Balance Strength Solver (ABSS) to adaptively balance steering strength for temporal consistency and visual fidelity. Experiments demonstrate substantial improvements in prompt alignment, event clarity, and scene consistency over existing baselines.
+When a prompt describes several events in sequence, a video model can blend them together or skip an event entirely. SwitchCraft steers each frame’s attention toward the part of the prompt that describes what should happen at that moment. It adjusts the strength of this guidance to keep successive events distinct while maintaining continuity across the scene, without retraining the model.

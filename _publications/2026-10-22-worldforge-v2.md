@@ -10,4 +10,4 @@ paperurl: 'https://arxiv.org/abs/2610.31640'
 citation: 'C Song, Y Yang, T Zhao, R Li, JT Zhou, C Zhang. (2026). &quot;WorldForge V2: Eliciting Camera-Trajectory Alignment in Video Diffusion Models.&quot; <i>arXiv preprint arXiv:2610.31640</i>.'
 ---
 
-WorldForge V2 combines training-free camera-trajectory guidance with efficient refinement and lightweight adaptation to control camera motion in pretrained video diffusion models.
+WorldForge V2 improves how closely a generated video follows a specified camera path. During generation, it reuses the previous denoising prediction to refine camera motion without an extra model evaluation. For data-efficient training, Trajectory LoRA adapts only the network blocks most responsive to camera guidance. In our experiments, training on a single scene was enough to transfer camera control to unseen scenes.

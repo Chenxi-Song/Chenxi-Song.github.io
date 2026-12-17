@@ -204,9 +204,13 @@ aside { grid-area: profile; }
 }
 .author__clustrmaps img { height: auto; margin: auto; }
 .author__count { line-height: 1.25; }
-.author__count b { color: inherit; font-weight: 600; }
+.author__count b { color: inherit; font-size: 11px; font-weight: 600; }
+/* Fit the rounded frame to the map instead of the widget's 139px minimum. */
+.author__clustrmaps #mapmyvisitors-widget {
+  min-height: 0;
+  isolation: isolate;
+}
 /* Overlay the total only once MapMyVisitors has inserted its widget. */
-.author__clustrmaps #mapmyvisitors-widget { isolation: isolate; }
 #mapmyvisitors-widget ~ .author__count {
   position: absolute;
   inset: 0 0 auto;

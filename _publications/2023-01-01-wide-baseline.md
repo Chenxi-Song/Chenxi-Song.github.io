@@ -10,4 +10,4 @@ paperurl: 'https://doi.org/10.1016/j.displa.2023.102503'
 citation: 'C Song, S Wang, J Wei, Y Zhao, R Zhang. (2023). &quot;Wide-baseline view synthesis for light-field display based on plane-depth-fused sweep volume.&quot; <i>Displays</i>. 79, 102503.'
 ---
 
-This work presents a wide-baseline view synthesis method for light-field display applications, utilizing a plane-depth-fused sweep volume technique to generate high-quality novel views across large baseline distances.
+This work generates intermediate views for a light-field display from images captured at the four corners of a 4 × 4 camera array. It combines partial depth maps with a plane-sweep volume to align image features across widely spaced cameras. Two convolutional networks then infer scene depth and predict the color of each pixel in the target view. We tested the synthesized views on a glasses-free 3D display.

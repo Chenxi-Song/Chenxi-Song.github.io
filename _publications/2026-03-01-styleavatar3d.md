@@ -10,4 +10,4 @@ paperurl: 'https://ieeexplore.ieee.org/abstract/document/11382190'
 citation: 'C Zhang, Y Chen, Y Fu, W Cheng, Z Zhou, W Jiang, Z Wang, B Fu, T Chen, G Yu, G Lin, C Song. (2026). &quot;StyleAvatar3D: Leveraging Image-Text Diffusion Models for High-Fidelity 3D Avatar Generation.&quot; <i>IEEE J-STSP</i>.'
 ---
 
-This paper presents StyleAvatar3D, a method for generating high-quality, stylized 3D avatars that utilizes pre-trained image-text diffusion models for data generation and a GAN-based 3D generation network for training.
+StyleAvatar3D uses a pretrained image diffusion model to create training images of stylized avatars from multiple viewpoints. Poses from existing 3D models and prompts tailored to each viewpoint guide image generation. A 3D generative adversarial network learns from these images, with a coarse-to-fine discriminator that accounts for mismatches between the requested poses and the generated views. The system can also create an avatar from a reference image.
