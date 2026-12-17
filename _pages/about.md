@@ -17,9 +17,10 @@ redirect_from:
 <section class="news" id="news" aria-labelledby="news-title">
   <h2 id="news-title">News</h2>
   <ul class="home__news" tabindex="0" aria-labelledby="news-title">
+    <li><span class="when">Dec 2026</span><span aria-hidden="true" class="news-icon">🎉</span><span><a href="https://chenxi-song.github.io/worldinworld/">World in World</a> has been accepted at <strong>ICLR 2027</strong>!</span></li>
     <li><span class="when">Dec 2026</span><span aria-hidden="true" class="news-icon">🏠</span><span>We released <a href="https://chenxi-song.github.io/design2real/">Design2Real</a>, a video world model with control over scene layout and appearance.</span></li>
     <li><span class="when">Oct 2026</span><span aria-hidden="true" class="news-icon">📷</span><span><a href="https://github.com/Westlake-AGI-Lab/WorldForge">WorldForge V2</a> — data-efficient training for camera-trajectory-controlled generation.</span></li>
-    <li><span class="when">Sep 2026</span><span aria-hidden="true" class="news-icon">🌍</span><span><a href="https://chenxi-song.github.io/worldinworld/">World in World</a> is out, with the paper, project page, and code.</span></li>
+    <li><span class="when">Sep 2026</span><span aria-hidden="true" class="news-icon">🌍</span><span><a href="https://chenxi-song.github.io/worldinworld/">World in World</a> is released — a 4D world model that lets you freely explore scenes in a video.</span></li>
     <li><span class="when">Sep 2026</span><span aria-hidden="true" class="news-icon">🎬</span><span><a href="#core-vfi">CoRe-VFI</a> is proposed, enabling video frame interpolation at 2&times;&ndash;32&times; and even higher factors.</span></li>
     <li><span class="when">Apr 2026</span><span aria-hidden="true" class="news-icon">🏆</span><span><a href="https://worldforge-agi.github.io">WorldForge</a> was selected as a CVPR 2026 <strong>Highlight</strong>!</span></li>
     <li><span class="when">Feb 2026</span><span aria-hidden="true" class="news-icon">🎉</span><span><strong>5</strong> of our papers were accepted at <strong>CVPR 2026</strong>.</span></li>
